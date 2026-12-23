@@ -27,15 +27,18 @@ every headline number from the raw data.
   χ² ≈ 2.4 on 3 degrees of freedom (p ≈ 0.50): **the day-to-day
   spread is fully explained by shot noise alone; no detectable drift**
   at the ±0.012 level. (Stated honestly: this mean sits ~3σ *below*
-  the best published single Kingston run we could find, 2.752 ± 0.006.
+  the best published single Kingston run we could find, 2.752 ± 0.006
+  — the gap of 0.039 measured against the four-day sample sd of
+  0.010 combined with the published ±0.006.
   The claim is stability, not parity with the best run.)
 - **GHZ-16 reproducibility.** All-agree populations 73.2%, 73.1%,
   73.75%, 73.14% across the four days — mean **73.30%**. Entanglement
   at n = 16 is certified independently by a parity-oscillation
   fidelity measurement, F = 0.657 > 0.5.
 - **Readout-corrected CHSH.** With same-session readout calibration,
-  **S = 2.804 ± 0.013** — 0.024 ± 0.013 (≈1.8σ) from the Tsirelson
-  bound 2√2. Statistically consistent with the quantum maximum; not
+  **S = 2.803 ± 0.012** by full assignment-matrix inversion (2.804 by
+  the visibility-scaling cross-check) — 0.025 ± 0.012 (≈2σ) from the
+  Tsirelson bound 2√2. Statistically consistent with the quantum maximum; not
   claimed equal to it. The corrected GHZ-16 all-agree population for
   the mitigation-session run is ≈ 91.0% — a two-string *population
   estimate* under an independent-readout model, **not a fidelity**,
@@ -109,11 +112,13 @@ that disagrees with the lab notebook.
 ## Data notes and known gaps
 
 - **Job count.** `jobs.csv` has **111 rows** — every distinct job ID
-  named in the lab notebook. The proposal text elsewhere says "108
-  jobs reconciled to the runtime ledger"; the 3-job difference could
-  not be resolved from the notebook alone (the account workload list
-  appears to have been counted under a slightly different convention)
-  and is flagged here rather than silently harmonised.
+  named in the lab notebook, and the runtime ledger reconciles
+  session-by-session to the final balance. An earlier draft figure
+  of "108 jobs" was traced to an account workload-list count and
+  matched no count derivable from the notebook; the notebook's one
+  ID-shaped string not in this file is a mistranscription the
+  notebook itself corrects (see the last bullet). Resolved
+  2026-12-23; the proposal text now says 111 throughout.
 - **Invalid runs are included and labelled**: four teleportation jobs
   truncated by the Composer, and a six-job patience test whose delays
   the Composer silently transpiled to zero — marked "do not cite" in

@@ -25,7 +25,7 @@ record on IBM's ibm_kingston: a four-day pre-registered baseline
 (CHSH and GHZ-16 repeated across four days and calibration cycles;
 the day-to-day spread is statistically indistinguishable from shot
 noise alone), same-session readout calibration and error mitigation
-(corrected CHSH 2.804 ± 0.013), a completed VQE study of the H₂
+(corrected CHSH 2.803 ± 0.012), a completed VQE study of the H₂
 ground state whose hardware dissociation curve lands its equilibrium
 exactly on the simulator value, and a GHZ-32 prediction test whose
 registered prediction missed — and is reported as a miss, in full,
@@ -37,12 +37,15 @@ one remaining pre-registered experiment.
 
 **What the funds build**
 
-1. **The open dataset** — raw counts for every job, analysis code,
-   circuit definitions, pre-registration records, and the invalid
-   runs flagged with their reasons, in a public repository with a
-   DOI-minted archive copy. (Assembled and verified locally;
-   published as Milestone 1, at submission, whether or not the grant
-   is awarded.)
+1. **The open dataset** — the counts for every job at the
+   granularity the record holds them (full distributions for 60 of
+   111 jobs; labelled recorded summaries for the rest), analysis
+   code including a script that recomputes every headline statistic
+   from the counts, circuit definitions, pre-registration records,
+   and the invalid runs flagged with their reasons, in a public
+   repository with a DOI-minted archive copy. (Assembled and
+   verified locally; published as Milestone 1, before submission,
+   whether or not the grant is awarded.)
 2. **The protocol** — a documented, step-by-step longitudinal
    characterisation protocol, including the pre-registration
    template, written for users with a free IBM account and no
@@ -72,14 +75,15 @@ one remaining pre-registered experiment.
 **Links**
 
 - Dataset repository: ⟦REPOSITORY URL — fill in at publication;
-  Milestone 1 publishes it at submission⟧
+  Milestone 1 publishes it before submission⟧
 - Metriq: ⟦submission link — created at Milestone 1⟧
 
 **Applicant background**
 
 An independent researcher with no institutional affiliation, working
 in his own time on a free IBM Quantum account. In December 2026 he
-ran a 111-job pre-registered experiment series on ibm_kingston —
+ran a 111-job experiment series with pre-registered predictions at
+its core on ibm_kingston —
 baseline repeats, error mitigation, a complete VQE hardware study,
 and a prediction test that missed and was published anyway — with
 full cost accounting and every statistic recomputable from the raw
@@ -90,8 +94,9 @@ the preliminary work was done for exactly $0 of funding.
 ---
 
 **The video.** The application also includes a two-minute video. The
-script is prepared (`unitary-video-script-2026-12-23.md`, ~299
-words, numbers and caveats intact). It is to be **recorded walking
+script is prepared (`unitary-video-script-2026-12-23.md`, 319
+words, re-cut 2026-12-23 to the four-day record — completed VQE and
+the GHZ-32 miss included — with numbers and caveats intact). It is to be **recorded walking
 the published repository** — the dataset, the pre-registration log,
 and the frozen, hashed prediction on screen — so the video and the
 repo corroborate each other. Recording and submission remain the

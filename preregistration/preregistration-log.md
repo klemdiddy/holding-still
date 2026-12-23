@@ -24,8 +24,13 @@ stronger standard this log is the bridge to.
 ### 2026-12-18 — GHZ ladder extension (written before the runs)
 - Prediction: GHZ-20 all-agree 67–68% and GHZ-24 all-agree 61–63%,
   from the ~2.15%/qubit exponential fit to the Day-1 ladder.
-  **Outcome: HIT, both** — 68.75% (top edge of band) and 62.19%
-  (jobs dcikq61kg2os73ejpv2g, dcikqe1kg2os73ejpvi0).
+  **Outcome: GHZ-24 HIT** — 62.19%, inside its 61–63% band.
+  **GHZ-20 graded as measured** — 68.75% against the registered
+  67–68% band is 0.75 points *above* the top of the band, outside
+  it; this log originally called it a hit ("top edge of band"),
+  which was generous. Corrected 2026-12-23 on deep review: the
+  value stands as measured, not rounded into a hit.
+  (Jobs dcikq61kg2os73ejpv2g, dcikqe1kg2os73ejpvi0.)
 
 ### Registered before Day 3 (by 2026-12-22) — the three-day baseline test
 - Prediction: Day-3 CHSH S = 2.72 ± 0.02 (band 2.70–2.74).
