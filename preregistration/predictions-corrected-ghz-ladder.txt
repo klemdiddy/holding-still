@@ -1,0 +1,73 @@
+FROZEN PREDICTION - READOUT-CORRECTED GHZ LADDER
+Holding Still: an open longitudinal characterisation of a NISQ device
+Frozen: 2026-12-23 (before any corrected-ladder circuits have run)
+Status: this file is hashed (SHA-256) at freezing; the hash is recorded
+in preregistration-log.md and in the repository README. The bands below
+do not move after this date. Whatever the runs show is published,
+including a miss.
+
+THE EXPERIMENT BEING PREDICTED
+A GHZ ladder on ibm_kingston at n = 3, 5, 8, 12, 16, 20, 24 (the sizes
+the raw ladder has already measured), 8,192 shots per rung, circuit as
+in the existing series (Hadamard on q0, CNOT ladder). At every rung, in
+the same session, a readout-calibration pair is run on the same qubits:
+prepare all-zeros and measure; prepare all-ones and measure (8,192
+shots each). The corrected all-agree population at each rung is the
+two-string estimate
+
+    corrected = [ zeros / s0 + ones / s1 ] / shots
+
+where s0 = P(read all-zeros | prepared all-zeros) and s1 = P(read
+all-ones | prepared all-ones) from that rung's own calibration pair.
+This is exactly the method applied to the 2026-12-22 mitigation session
+(which gave the n = 16 corrected estimate of 91.0%). Corrected figures
+are population estimates under an independent-readout model. They are
+not state fidelities, and at small n the estimator can saturate near
+100%; that saturation is a property of the estimator, stated here in
+advance, not something to be explained away afterwards.
+
+HOW THESE BANDS WERE DERIVED (all inputs already in this dataset)
+The 2026-12-22 calibration pair read all-zeros back at 7304/8192 =
+89.16% and all-ones at 6263/8192 = 76.45% at n = 16, implying mean
+per-qubit readout flips of 0.715% (0->1) and 1.664% (1->0) under the
+independence model. Scaling those survivals to each rung,
+s(n) = s(16)^(n/16), and applying the two-string correction to the
+existing raw ladder counts (2026-12-18 asymmetry ladder for n = 3, 5,
+8, 12, 16; the 2026-12-18 prediction-test jobs for n = 20, 24) gives
+model point estimates for the corrected ladder. The bands below are
+those estimates widened by day-to-day variation seen in the raw series
+(raw GHZ-16 ranged 73.1-75.6% across sessions). The n = 16 band is
+anchored on the one existing same-session corrected measurement
+(91.0%, 2026-12-22), as committed in the proposal draft; the model
+estimate from the 2026-12-18 raw rung (87.7%) is the reason the band
+is not narrower.
+
+PREDICTED CORRECTED ALL-AGREE POPULATIONS (percent)
+  n =  3 :  96 to 100   (model estimate ~100, estimator saturated)
+  n =  5 :  95 to 100   (model estimate 99.3)
+  n =  8 :  93 to 100   (model estimate 96.7)
+  n = 12 :  86 to  93   (model estimate 89.6)
+  n = 16 :  88 to  94   (anchor: 91.0 measured 2026-12-22)
+  n = 20 :  82 to  90   (model estimate 86.1)
+  n = 24 :  77 to  85   (model estimate 81.1)
+
+STRUCTURAL PREDICTIONS
+  S1. The corrected all-agree exceeds the raw all-agree at every rung.
+  S2. The correction margin (corrected minus raw, in percentage
+      points) grows with n, and reaches at least 12 points at n = 24.
+      (Model margins from existing data: +3.5, +5.7, +8.7, +11.3,
+      +14.6, +17.4, +18.9 for n = 3..24.)
+
+SCORING RULE (fixed in advance)
+  - A rung scores HIT if the corrected all-agree measured under the
+    method above falls inside its band.
+  - The prediction as a whole scores HIT if and only if at least 6 of
+    the 7 rungs are in band, AND n = 16 is in band, AND structural
+    prediction S1 holds at every rung.
+  - Anything else is a MISS and will be reported as a miss, in the
+    dataset and in any write-up, with the same prominence as a hit.
+  - If the device is retired or materially changed before the runs,
+    the bands still stand as written; the change is documented as a
+    series break and the grading says so.
+
+End of frozen prediction.

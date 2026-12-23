@@ -1,0 +1,22 @@
+{
+ "description": "Inputs for the readout-corrected CHSH (Day 3, 2026-12-22), as recorded in the lab notebook. Per-qubit readout flip rates for the two CHSH qubits (drawn q0/q1), derived from that afternoon's 16-qubit calibration pair (jobs dcldnh4f4m3s73chi3kg and dcldnrm3bgfs73drnhag, 8192 shots each). The 0->1 rates are exact (cal A outcome list was complete); the 1->0 rates are lower bounds (cal B top strings only), so the true correction is, if anything, slightly larger. Method: full 4x4 tensor-product assignment matrix inverted per setting and applied to the Day-3 counts. Notebook result: S corrected = 2.803 (visibility cross-check 2.804).",
+ "calibration_shots": 8192,
+ "eps_0_to_1": {
+  "q0": 0.0078125,
+  "q1": 0.0009765625
+ },
+ "eps_1_to_0": {
+  "q0": 0.0157470703125,
+  "q1": 0.0126953125
+ },
+ "eps_counts": {
+  "0_to_1": {
+   "q0": 64,
+   "q1": 8
+  },
+  "1_to_0": {
+   "q0": 129,
+   "q1": 104
+  }
+ }
+}

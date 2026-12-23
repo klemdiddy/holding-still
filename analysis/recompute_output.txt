@@ -1,0 +1,37 @@
+== CHSH baseline, four days (16,384 shots per setting) ==
+  S on 2026-12-17                                            computed     2.7159   notebook     2.7160   MATCH
+  S on 2026-12-18                                            computed     2.7246   notebook     2.7250   MATCH
+  S on 2026-12-22                                            computed     2.7006   notebook     2.7010   MATCH
+  S on 2026-12-23                                            computed     2.7094   notebook     2.7090   MATCH
+  four-day CHSH mean                                         computed     2.7126   notebook     2.7130   MATCH
+  sample sd of the four S values: 0.0102 (notebook 0.010)
+  chi-square vs a constant, using per-day shot-noise sigma (0.0115, 0.0114, 0.0115, 0.0115): chi2 = 2.36 on 3 dof (notebook ~2.4, p ~ 0.50 -> spread explained by shot noise alone)
+== GHZ-16 all-agree, four days (8,192 shots) ==
+  2026-12-17: notebook percentage used directly (73.2%) - zeros/ones split not recorded for day 1
+  GHZ-16 all-agree on 2026-12-18 (%)                         computed    73.1079   notebook    73.1000   MATCH
+  GHZ-16 all-agree on 2026-12-22 (%)                         computed    73.7549   notebook    73.7500   MATCH
+  GHZ-16 all-agree on 2026-12-23 (%)                         computed    73.1445   notebook    73.1400   MATCH
+  four-day GHZ-16 mean (%)                                   computed    73.3018   notebook    73.3000   MATCH
+== Readout-corrected CHSH, Day 3 (2026-12-22) ==
+  corrected E per setting: +0.7112, +0.6700, +0.6934, -0.7286 (notebook +0.7112, +0.6700, +0.6934, -0.7286)
+  readout-corrected CHSH S                                   computed     2.8032   notebook     2.8030   MATCH
+  visibility cross-check: raw S / 0.96309 = 2.804 (notebook 2.804; proposal quotes S = 2.804 +/- 0.013)
+== Readout-corrected GHZ-16, mitigation session (2026-12-22) ==
+  corrected GHZ-16 all-agree (%)                             computed    90.9584   notebook    91.0000   MATCH
+  (two-string estimate under an independent per-qubit readout model - a population estimate, not a fidelity)
+== VQE on H2 (ibm_kingston, 2026-12-23) ==
+  Phase A corrected E at theta* = -2.918056 (Ha)             computed    -1.1342   notebook    -1.1342   MATCH
+  its shot-noise error: +/- 0.0049 (notebook +/- 0.0049)
+  Phase A raw parabola minimum (Ha)                          computed    -1.1073   notebook    -1.1073   MATCH
+  Phase A corrected parabola minimum (Ha)                    computed    -1.1276   notebook    -1.1276   MATCH
+  corrected minimum at theta = -2.890 (notebook -2.890; simulator theta* = -2.918056)
+  Phase B corrected minima vs exact:
+  Phase B corrected minimum at R=0.6 A (Ha)                  computed    -1.1140   notebook    -1.1140   MATCH
+  Phase B corrected minimum at R=0.9 A (Ha)                  computed    -1.1111   notebook    -1.1111   MATCH
+  Phase B corrected minimum at R=1.2 A (Ha)                  computed    -1.0574   notebook    -1.0574   MATCH
+  hardware dissociation-curve minimum at R = 0.735 A (simulator equilibrium 0.735 A; registered band ~0.05 A -> HIT)
+  ZNE E(0) from raw energies (Ha)                            computed    -1.1210   notebook    -1.1210   MATCH
+  ZNE E(0) from corrected energies (Ha)                      computed    -1.1396   notebook    -1.1396   MATCH
+  exact: -1.137306 Ha -> the two mitigation routes bracket it (-1.1342 above, -1.1396 below)
+
+All headline numbers recomputed from data/ match the lab notebook.
