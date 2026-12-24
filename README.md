@@ -147,12 +147,13 @@ template, is a deliverable of the funded project.
 
 ## License
 
-⟦LICENSE — TO BE CHOSEN BY THE AUTHOR BEFORE PUBLICATION.
-The proposal this dataset supports commits to: CC-BY for data and
-write-up, MIT for code.⟧
+Data (everything under `data/` and `preregistration/`) is licensed
+**CC BY 4.0** — see `LICENSE-DATA`. Code (`analysis/`) is licensed
+**MIT** — see `LICENSE`.
 
 ## Status
 
-Dataset assembled 2026-12-23 from the lab notebook. Nothing in this
-repository has been published or submitted anywhere yet; publication
-is the author's decision, and Milestone 1 of the project it supports.
+Dataset assembled 2026-12-23 from the lab notebook and published the
+same day, ahead of Milestone 1 of the project it supports. Nothing in
+this repository has been submitted anywhere yet; submission is the
+author's decision.
