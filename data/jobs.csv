@@ -110,3 +110,11 @@ date,experiment,job_id,backend,shots,cost_ru,counts,counts_status,summary,notes
 2026-12-23,"CHSH day-4 repeat (a=90,b=-45)",dcm0vc9kg2os73eombrg,ibm_kingston,16384,0.106382,00:1462;01:6971;10:6646;11:1305,full,,
 2026-12-23,GHZ-16 repeat (baseline day 4),dcm0vkks3rfc73beit9g,ibm_kingston,8192,0.070899,all-zeros:3395;all-ones:2597;other:2200,extremes_only,all-agree 73.14%,
 2026-12-23,GHZ-32 prediction test,dcm100m3bgfs73dsnqd0,ibm_kingston,8192,0.071123,all-zeros:2651;all-ones:1226;other:4315,extremes_only,all-agree 47.33% - registered prediction MISSED (bands 51-55% and 48-56%),Cost from the session reconciliation (28-job session total 1.766290 RU minus itemised costs)
+2026-12-26,Day-5 bracketed CHSH calibration open |00>,dco4d9cf4m3s73cld0r0,ibm_kingston,8192,,00:8131;01:58;10:3;11:0,full,99.26% read as |00>,"Opening calibration of the Day-5 bracket, physical qubits 0-1 (same pair as the CHSH settings); job completed 17:58:52 ET but its results page lagged ~32 min, so the settings were submitted later than designed. Day-5 session (8 jobs) total 0.708288 RU; per-job costs not itemised in the notebook; balance 1.533031 -> 0.824743 RU"
+2026-12-26,Day-5 bracketed CHSH calibration open |11>,dco4sle3bgfs73dvkn2g,ibm_kingston,8192,,00:6;01:166;10:156;11:7864,full,96.00% read as |11>,
+2026-12-26,"CHSH day-5 bracketed (a=0,b=45)",dco4t69kg2os73erhj60,ibm_kingston,16384,,00:7192;01:1260;10:1296;11:6636,full,,"Day-5 bracketed session: identical circuits/settings to Day 1, calibration pairs before and after; see notes/day5-lab-notes-2026-12-26.md"
+2026-12-26,"CHSH day-5 bracketed (a=0,b=-45)",dco4tmkf4m3s73cldll0,ibm_kingston,16384,,00:6983;01:1388;10:1417;11:6596,full,,
+2026-12-26,"CHSH day-5 bracketed (a=90,b=45)",dco4u1ks3rfc73bhedi0,ibm_kingston,16384,,00:7094;01:1346;10:1317;11:6627,full,,
+2026-12-26,"CHSH day-5 bracketed (a=90,b=-45)",dco4uce3bgfs73dvkpl0,ibm_kingston,16384,,00:1396;01:6915;10:7003;11:1070,full,,
+2026-12-26,Day-5 bracketed CHSH calibration close |00>,dco4uoks3rfc73bheejg,ibm_kingston,8192,,00:8164;01:25;10:3;11:0,full,99.66% read as |00>,Closing calibration of the Day-5 bracket
+2026-12-26,Day-5 bracketed CHSH calibration close |11>,dco4v6ks3rfc73bhefj0,ibm_kingston,8192,,00:1;01:145;10:164;11:7882,full,96.22% read as |11>,
