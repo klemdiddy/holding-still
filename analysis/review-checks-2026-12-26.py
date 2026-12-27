@@ -81,28 +81,41 @@ print(f"  all five runs mean {100 * np.mean([p for _, p in runs]):.2f}%, "
       f"chi2 = {chi2([p for _, p in runs]):.2f} on 4 dof")
 print(f"  second 2026-12-22 run vs baseline mean: {100 * (fresh - m):+.2f} points = {z:.1f} sigma")
 
-print("== 3. Drift in the individual CHSH correlators (raw) ==")
+print("== 3. Stability of the individual CHSH settings (raw) ==")
+# The 2026-12-23 circuits used the opposite sign convention for the angles.
+# IBM's job records show rx(3*pi/4) on q1 for the job labelled (a=0,b=45) that
+# day, against rx(pi/4) on 2026-12-22 and 2026-12-26; the (a=0,b=-45) and
+# (a=90,b=45) jobs are flipped to match. Flipping both angles leaves every
+# ideal correlator unchanged, so S is unaffected, but settings must be compared
+# by circuit, not by label. Circuits inspected: all 2026-12-23 and 2026-12-26
+# settings except (a=90,b=-45), and (a=0,b=45) on 2026-12-22. The rest,
+# including 2026-12-17 and 12-18, are inferred from the labels and values.
+FLIPPED_DAY = "2026-12-23"
 ORDER = ["(a=0,b=45)", "(a=0,b=-45)", "(a=90,b=45)", "(a=90,b=-45)"]
+SIGN = [1, 1, 1, -1]
 days = {}
 for r in rows:
     if "CHSH" in r["experiment"]:
         for i, tag in enumerate(ORDER):
             if tag in r["experiment"]:
                 c = np.array([counts(r)[k] for k in KEYS])
-                e = float(c @ [1, -1, -1, 1]) / c.sum()
+                e = SIGN[i] * float(c @ [1, -1, -1, 1]) / c.sum()
                 days.setdefault(r["date"], {})[i] = (e, (1 - e * e) / c.sum())
 dates = sorted(days)
 assert len(dates) == 5 and all(len(days[d]) == 4 for d in dates)
+by_circuit = {d: ({0: v[1], 1: v[0], 2: v[3], 3: v[2]} if d == FLIPPED_DAY else v)
+              for d, v in days.items()}
 
-def chi2_terms(use):
+def chi2_terms(table, use):
     total = 0.0
     for i in range(4):
-        e = np.array([days[d][i][0] for d in use]); v = np.array([days[d][i][1] for d in use])
+        e = np.array([table[d][i][0] for d in use]); v = np.array([table[d][i][1] for d in use])
         w = (e / v).sum() / (1 / v).sum()
-        c = float(((e - w) ** 2 / v).sum()); total += c
-        print(f"    {ORDER[i]:<13} {' '.join(f'{x:+.4f}' for x in e)}   chi2 = {c:5.1f} on {len(use) - 1} dof")
-    print(f"    all four settings: chi2 = {total:.1f} on {4 * (len(use) - 1)} dof")
+        total += float(((e - w) ** 2 / v).sum())
+    return total, 4 * (len(use) - 1)
 
-for label, use in [("four-day series", dates[:4]), ("five days", dates),
-                   ("five days without 2026-12-23", [d for d in dates if d != "2026-12-23"])]:
-    print(f"  {label}:"); chi2_terms(use)
+for label, table in [("matched by circuit (correct)", by_circuit), ("matched by label (misleading)", days)]:
+    print(f"  {label}: four-day chi2 = %.1f on %d dof; five-day chi2 = %.1f on %d dof"
+          % (chi2_terms(table, dates[:4]) + chi2_terms(table, dates)))
+for i, tag in enumerate(ORDER):
+    print(f"    |E| {tag:<13} " + " ".join(f"{by_circuit[d][i][0]:.4f}" for d in dates))

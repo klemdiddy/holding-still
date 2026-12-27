@@ -99,3 +99,13 @@ recorded in the lab notebook before the run, but the file was committed
 here at 20:15 ET, after the run ended at 18:39 ET, and no hash was
 published beforehand. Its grades should be read at the weaker,
 notebook-only standard of the reconstructed entries above.
+
+## Withdrawn before running — Day 6 (2026-12-27)
+
+`day6-per-setting-chsh.md` was published on 2026-12-26 at 23:56 ET and is
+withdrawn. **No Day-6 job was submitted.** Its premise, that the individual
+settings shifted on 2026-12-23, was wrong: that day's circuits used the opposite
+sign for the measurement angles, so settings with the same label were different
+circuits. Matched by circuit, the settings agree across all five days. The error
+was found while checking the job records before the run. The file and its scoring
+script are left unedited as the record of what was withdrawn.

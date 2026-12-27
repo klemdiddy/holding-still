@@ -10,22 +10,10 @@
   baseline mean (4 runs) 73.30%, chi2 = 1.17 on 3 dof
   all five runs mean 73.76%, chi2 = 19.26 on 4 dof
   second 2026-12-22 run vs baseline mean: +2.27 points = 4.3 sigma
-== 3. Drift in the individual CHSH correlators (raw) ==
-  four-day series:
-    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6621   chi2 =  16.4 on 3 dof
-    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6849   chi2 =  27.0 on 3 dof
-    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.7001   chi2 =  22.2 on 3 dof
-    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6622   chi2 =  41.2 on 3 dof
-    all four settings: chi2 = 106.8 on 12 dof
-  five days:
-    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6621 +0.6880   chi2 =  17.2 on 4 dof
-    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6849 +0.6576   chi2 =  27.2 on 4 dof
-    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.7001 +0.6749   chi2 =  22.4 on 4 dof
-    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6622 -0.6990   chi2 =  41.7 on 4 dof
-    all four settings: chi2 = 108.5 on 16 dof
-  five days without 2026-12-23:
-    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6880   chi2 =   0.8 on 3 dof
-    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6576   chi2 =   2.6 on 3 dof
-    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.6749   chi2 =   0.8 on 3 dof
-    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6990   chi2 =   2.5 on 3 dof
-    all four settings: chi2 = 6.7 on 12 dof
+== 3. Stability of the individual CHSH settings (raw) ==
+  matched by circuit (correct): four-day chi2 = 8.9 on 12 dof; five-day chi2 = 10.8 on 16 dof
+  matched by label (misleading): four-day chi2 = 106.8 on 12 dof; five-day chi2 = 108.5 on 16 dof
+    |E| (a=0,b=45)    0.6877 0.6925 0.6855 0.6849 0.6880
+    |E| (a=0,b=-45)   0.6564 0.6530 0.6454 0.6621 0.6576
+    |E| (a=90,b=45)   0.6713 0.6689 0.6683 0.6622 0.6749
+    |E| (a=90,b=-45)  0.7006 0.7102 0.7013 0.7001 0.6990

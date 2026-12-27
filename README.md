@@ -26,11 +26,14 @@ every headline number from the raw data.
   sample sd 0.010. A chi-square test against a constant gives
   χ² ≈ 2.4 on 3 degrees of freedom (p ≈ 0.50): **the day-to-day
   spread in S is consistent with shot noise alone; no detectable drift
-  in S** at the ±0.012 level. **The individual settings did drift:** on
-  2026-12-23 all four correlators moved by about 0.03–0.04 and the
-  moves cancelled in S (four settings together: χ² ≈ 107 on 12 dof;
-  without that day, the other four days give χ² ≈ 7 on 12 dof). The
-  stability claim is therefore about S, not about each setting. (Stated honestly: this mean sits ~3σ *below*
+  in S** at the ±0.012 level. **The individual settings were stable too, once
+  matched by circuit** (all four settings together: χ² ≈ 9 on 12 dof;
+  χ² ≈ 11 on 16 dof with Day 5). Matching matters because the
+  2026-12-23 circuits used the opposite sign for the measurement
+  angles, so that day's ±45 labels correspond to ∓45 on the other
+  days; S is unaffected. *Correction, 2026-12-27: this README briefly
+  said the settings had drifted on 2026-12-23. That was wrong. It
+  compared mismatched circuits.* (Stated honestly: this mean sits ~3σ *below*
   the best published single Kingston run we could find, 2.752 ± 0.006
   — the gap of 0.039 measured against the four-day sample sd of
   0.010 combined with the published ±0.006.
@@ -124,7 +127,8 @@ every headline number from the raw data.
   averaged calibrations.
 - `analysis/review-checks-2026-12-26.py` — post-publication checks: total
   uncertainty on the Day-5 corrected S, all five GHZ-16 runs together,
-  and drift in the individual CHSH settings. Saved output:
+  and stability of the individual CHSH settings, matched by circuit.
+  Saved output:
   `analysis/review_checks_output.txt`.
 - `notes/` — lab-notebook entries for the 2026-12-26 additions,
   including the Day-5 process caveat (the opening calibration was
