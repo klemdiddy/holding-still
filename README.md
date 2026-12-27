@@ -25,8 +25,12 @@ every headline number from the raw data.
   across four separate days and calibration cycles — mean **2.713**,
   sample sd 0.010. A chi-square test against a constant gives
   χ² ≈ 2.4 on 3 degrees of freedom (p ≈ 0.50): **the day-to-day
-  spread is fully explained by shot noise alone; no detectable drift**
-  at the ±0.012 level. (Stated honestly: this mean sits ~3σ *below*
+  spread in S is consistent with shot noise alone; no detectable drift
+  in S** at the ±0.012 level. **The individual settings did drift:** on
+  2026-12-23 all four correlators moved by about 0.03–0.04 and the
+  moves cancelled in S (four settings together: χ² ≈ 107 on 12 dof;
+  without that day, the other four days give χ² ≈ 7 on 12 dof). The
+  stability claim is therefore about S, not about each setting. (Stated honestly: this mean sits ~3σ *below*
   the best published single Kingston run we could find, 2.752 ± 0.006
   — the gap of 0.039 measured against the four-day sample sd of
   0.010 combined with the published ±0.006.
