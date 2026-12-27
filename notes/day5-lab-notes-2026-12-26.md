@@ -35,6 +35,13 @@ Cal-Close |11> `dco4v6ks3rfc73bhefj0`. Full counts are in `data/jobs.csv`.
   (half-spread), superseding the ±0.007 cross-session estimate from the free
   analysis pass (`analysis/free-analysis-pass-2026-12-26.py`).
 
+## Added in review (2026-12-26): total uncertainty
+
+Combining shot noise in the settings and calibration (±0.013) with the
+calibration half-spread (±0.010) gives corrected S = 2.844 ± 0.016. That is
+0.9σ above the Tsirelson bound 2√2 ≈ 2.828, so it is consistent with the bound
+and not evidence of exceeding it. See `analysis/review-checks-2026-12-26.py`.
+
 ## Process caveat (job timing)
 
 Cal-Open actually completed in 7 seconds (17:58:52 ET) but its results page

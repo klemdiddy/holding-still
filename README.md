@@ -73,6 +73,11 @@ every headline number from the raw data.
   reported as one. What the bracket bought was not a smaller systematic
   but a *measured* one: corrected S from this protocol carries
   ≈ ±0.010 calibration systematic, measured inside a single session.
+  Combined with shot noise in the settings and calibration (±0.013), the
+  total is **S = 2.844 ± 0.016**. The central value lies 0.015 *above*
+  the Tsirelson bound 2√2 ≈ 2.828, by about 0.9σ: consistent with the
+  bound, and not evidence of exceeding it. Readout inversion can
+  overshoot a physical limit in this way.
 - **A registered prediction that missed, reported as a miss.**
   Extrapolating the GHZ ladder, the GHZ-32 all-agree population was
   predicted at 48–56%. Measured: **47.33%** (8,192 shots) — below the
