@@ -123,8 +123,11 @@ every headline number from the raw data.
   - `predictions-corrected-ghz-ladder.txt`
   - `day5-bracketed-chsh-2026-12-26.md` — the Day-5 predictions and
     frozen analysis method, recorded in the lab notebook before the
-    run and extracted for this update.
-  - SHA-256: `0830b272b672f555a356030ced247fb0faabf26213167ab2b85411d5cb77893c`
+    run and extracted for this update. **It was committed here after
+    the run, not before** (run ended 18:39 ET, committed 20:15 ET), so
+    this repository cannot independently prove the timing.
+  - SHA-256 of `predictions-corrected-ghz-ladder.txt`:
+    `0830b272b672f555a356030ced247fb0faabf26213167ab2b85411d5cb77893c`
 - `submission/` — the distilled grant-application answers this
   dataset supports.
 

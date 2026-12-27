@@ -88,3 +88,14 @@ rule: [`predictions-corrected-ghz-ladder.txt`](predictions-corrected-ghz-ladder.
 - Status at freezing: **not yet run.** This is the one forward
   prediction in the project, and the first to be frozen to this
   standard.
+
+## Protocol deviation — Day 5 (2026-12-26)
+
+The provenance note at the top of this log says that, from the frozen
+prediction onward, predictions are committed to this repository and
+hashed *before* their circuits run. The Day-5 bracketed-CHSH
+pre-registration did not meet that standard. Its predictions were
+recorded in the lab notebook before the run, but the file was committed
+here at 20:15 ET, after the run ended at 18:39 ET, and no hash was
+published beforehand. Its grades should be read at the weaker,
+notebook-only standard of the reconstructed entries above.
