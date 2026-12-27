@@ -1,0 +1,79 @@
+{
+ "run_date": null,
+ "backend": "ibm_kingston",
+ "physical_qubits": null,
+ "job_ids": {
+  "cal open |00>": null,
+  "cal open |11>": null,
+  "(a=0,b=45)": null,
+  "(a=0,b=-45)": null,
+  "(a=90,b=45)": null,
+  "(a=90,b=-45)": null,
+  "cal close |00>": null,
+  "cal close |11>": null
+ },
+ "start_time_ET": {
+  "cal open |00>": null,
+  "cal open |11>": null,
+  "(a=0,b=45)": null,
+  "(a=0,b=-45)": null,
+  "(a=90,b=45)": null,
+  "(a=90,b=-45)": null,
+  "cal close |00>": null,
+  "cal close |11>": null
+ },
+ "two_qubit_gate_count": null,
+ "circuit_depth": null,
+ "backend_calibration_time": null,
+ "device_values_for_the_pair": null,
+ "counts": {
+  "cal open |00>": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "cal open |11>": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "(a=0,b=45)": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "(a=0,b=-45)": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "(a=90,b=45)": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "(a=90,b=-45)": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "cal close |00>": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  },
+  "cal close |11>": {
+   "00": null,
+   "01": null,
+   "10": null,
+   "11": null
+  }
+ }
+}
