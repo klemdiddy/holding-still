@@ -1,11 +1,19 @@
-import numpy as np, csv, re
+import csv, os, re
+
+import numpy as np
+
+JOBS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'jobs.csv')
+# This pass analyses the four-day series as it stood before the Day-5 run.
+LAST_DAY = '2026-12-23'
 
 # ---- Load CHSH counts straight from jobs.csv (integrity: raw S must match notebook) ----
 rows = {}
-with open('/home/hatch/workspace/goals/ai-programs-guide-daily-project/files/dataset-repo/data/jobs.csv') as f:
+with open(JOBS) as f:
     for r in csv.DictReader(f):
-        if 'CHSH' in r['experiment'] and r['counts_status'] == 'full':
+        if 'CHSH' in r['experiment'] and r['counts_status'] == 'full' and r['date'] <= LAST_DAY:
             m = re.search(r'a=(\d+),b=(-?\d+)', r['experiment'])
+            if m is None:   # calibration rows carry no settings
+                continue
             a, b = int(m.group(1)), int(m.group(2))
             counts = {}
             for part in r['counts'].split(';'):
