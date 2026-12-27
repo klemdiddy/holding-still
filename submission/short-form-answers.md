@@ -1,6 +1,8 @@
 # Unitary Fund Microgrant — short-form answers (distilled)
 
-**Status: PREPARED 2026-12-23 — NOT SUBMITTED.**
+**Status: prepared 2026-12-23; the application has since been submitted.
+This is the prepared draft, kept as written on that date, and may differ
+from the submitted text.**
 Distilled from the full proposal draft
 (`unitary-proposal-draft-2026-12-23.md`) to the length the actual
 application vehicle — a short form plus a two-minute video — calls

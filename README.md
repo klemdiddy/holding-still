@@ -201,9 +201,9 @@ Data (everything under `data/` and `preregistration/`) is licensed
 ## Status
 
 Dataset assembled 2026-12-23 from the lab notebook and published the
-same day, ahead of Milestone 1 of the project it supports. Nothing in
-this repository has been submitted anywhere yet; submission is the
-author's decision.
+same day, ahead of Milestone 1 of the project it supports. The Unitary
+Foundation microgrant application it supports has since been submitted;
+no decision has been received.
 
 Updated 2026-12-26 (evening): Day 5 added — 8 jobs, 119 total — with its
 pre-registration, lab notes, and analysis code. Prepared after the Quantum
