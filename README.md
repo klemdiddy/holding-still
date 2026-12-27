@@ -107,6 +107,10 @@ every headline number from the raw data.
 - `analysis/day5-bracketed-chsh-analysis-2026-12-26.py` — the Day-5
   bracket analysis: raw and corrected S under opening, closing, and
   averaged calibrations.
+- `analysis/review-checks-2026-12-26.py` — post-publication checks: total
+  uncertainty on the Day-5 corrected S, all five GHZ-16 runs together,
+  and drift in the individual CHSH settings. Saved output:
+  `analysis/review_checks_output.txt`.
 - `notes/` — lab-notebook entries for the 2026-12-26 additions,
   including the Day-5 process caveat (the opening calibration was
   ~35 minutes old when the settings ran; the timing is recorded as

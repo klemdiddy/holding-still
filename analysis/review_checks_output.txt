@@ -1,0 +1,31 @@
+== 1. Day-5 corrected CHSH: total uncertainty ==
+  S = 2.8438; shot noise (settings + calibration) 0.0129; calibration half-spread 0.0100; total 0.0163
+  2*sqrt(2) = 2.8284; excess +0.0154 = 0.94 sigma
+== 2. All GHZ-16 all-agree runs (8,192 shots) ==
+  73.20% +/- 0.49  2026-12-17 baseline (percentage only)
+  73.11% +/- 0.49  2026-12-18 GHZ-16 repeat (baseline day 2; also asymmetry-ladder n=16 rung)
+  73.75% +/- 0.49  2026-12-22 GHZ-16 repeat (baseline day 3)
+  75.57% +/- 0.47  2026-12-22 GHZ-16 fresh (readout-mitigation session)
+  73.14% +/- 0.49  2026-12-23 GHZ-16 repeat (baseline day 4)
+  baseline mean (4 runs) 73.30%, chi2 = 1.17 on 3 dof
+  all five runs mean 73.76%, chi2 = 19.26 on 4 dof
+  second 2026-12-22 run vs baseline mean: +2.27 points = 4.3 sigma
+== 3. Drift in the individual CHSH correlators (raw) ==
+  four-day series:
+    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6621   chi2 =  16.4 on 3 dof
+    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6849   chi2 =  27.0 on 3 dof
+    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.7001   chi2 =  22.2 on 3 dof
+    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6622   chi2 =  41.2 on 3 dof
+    all four settings: chi2 = 106.8 on 12 dof
+  five days:
+    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6621 +0.6880   chi2 =  17.2 on 4 dof
+    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6849 +0.6576   chi2 =  27.2 on 4 dof
+    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.7001 +0.6749   chi2 =  22.4 on 4 dof
+    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6622 -0.6990   chi2 =  41.7 on 4 dof
+    all four settings: chi2 = 108.5 on 16 dof
+  five days without 2026-12-23:
+    (a=0,b=45)    +0.6877 +0.6925 +0.6855 +0.6880   chi2 =   0.8 on 3 dof
+    (a=0,b=-45)   +0.6564 +0.6530 +0.6454 +0.6576   chi2 =   2.6 on 3 dof
+    (a=90,b=45)   +0.6713 +0.6689 +0.6683 +0.6749   chi2 =   0.8 on 3 dof
+    (a=90,b=-45)  -0.7006 -0.7102 -0.7013 -0.6990   chi2 =   2.5 on 3 dof
+    all four settings: chi2 = 6.7 on 12 dof
