@@ -34,7 +34,13 @@ every headline number from the raw data.
 - **GHZ-16 reproducibility.** All-agree populations 73.2%, 73.1%,
   73.75%, 73.14% across the four days — mean **73.30%**. Entanglement
   at n = 16 is certified independently by a parity-oscillation
-  fidelity measurement, F = 0.657 > 0.5.
+  fidelity measurement, F = 0.657 > 0.5. **A fifth run is not in that
+  mean:** a second GHZ-16 on 2026-12-22, taken in the readout-mitigation
+  session, gave 75.57%, which is 2.3 points (≈4.3σ of shot noise) above
+  the baseline mean. The four baseline runs agree within shot noise
+  (χ² ≈ 1.2 on 3 dof); all five do not (mean 73.76%, χ² ≈ 19 on 4 dof).
+  The cause is not established, so the claim is stability across the
+  four baseline runs, not across every GHZ-16 run.
 - **Readout-corrected CHSH.** With same-session readout calibration,
   **S = 2.803 ± 0.012** by full assignment-matrix inversion (2.804 by
   the visibility-scaling cross-check) — 0.025 ± 0.012 (≈2σ) from the
