@@ -109,3 +109,18 @@ sign for the measurement angles, so settings with the same label were different
 circuits. Matched by circuit, the settings agree across all five days. The error
 was found while checking the job records before the run. The file and its scoring
 script are left unedited as the record of what was withdrawn.
+
+## Frozen before running — Day 6, repeated-rotation test (2026-12-27)
+
+`day6-angle-amplification.md` predicts whether qubit 1's final rotation really
+turns about 1.4 degrees too far. It replaces the withdrawn test above.
+**Not yet run** when this entry was published.
+
+SHA-256:
+
+- Prediction, `preregistration/day6-angle-amplification.md`:
+  `d3745bd2b9d58dbe3540e6f60a86124f65c18a8500e88227a6c64c5415905548`
+- Scoring script, `analysis/day6-angle-score.py`:
+  `eed87d296e0036735296b2e89e947f53189832683664dc0541d8d4216f119184`
+- Circuits, `cat circuits/day6-angle/*.qasm | sha256sum`:
+  `25118a2c93a7c7b089fd721a6942be1ac04afb3b9db28d5e127bf950e3757d45`

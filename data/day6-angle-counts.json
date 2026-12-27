@@ -1,0 +1,94 @@
+{
+ "run_date": null,
+ "backend": "ibm_kingston",
+ "physical_qubit": 1,
+ "backend_calibration_time": null,
+ "first": {
+  "rx45x10": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx45x14": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx135x6": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx135x10": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "sxx9": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "sxx11": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  }
+ },
+ "second": {
+  "sxx11": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "sxx9": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx135x10": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx135x6": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx45x14": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  },
+  "rx45x10": {
+   "job_id": null,
+   "start_time_ET": null,
+   "gates_sent": null,
+   "0": null,
+   "1": null
+  }
+ }
+}
